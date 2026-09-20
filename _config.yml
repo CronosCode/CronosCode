@@ -2,14 +2,14 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Daniel Branysh # the website title (if blank, full name will be used instead)
+title: CronosCode # the website title (if blank, full name will be used instead)
 first_name: Daniel
 middle_name: 
 last_name: Branysh
 contact_note: >
-  I can be reached by phone at (432) 770-5384
+  Get in touch at <a href="mailto:danielbranysh@gmail.com">danielbranysh@gmail.com</a>.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Daniel Branysh's corner of the internet. Software engineering, applied data science, and curiosity put into practice.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -86,8 +86,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: CronosCode
+blog_description: Notes on software engineering, data science, and learning by building.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 

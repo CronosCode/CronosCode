@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="theme-color" content="#f7f6f2">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CronosCode">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/cronoscode.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/studio.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="CronosCode home"><span class="brand-symbol" aria-hidden="true">c<span>c</span></span>Cronos<span class="brand-light">Code</span><span class="brand-period">.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#writing">Writing</a><a href="#about">About</a><a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="site-footer shell"><a class="footer-brand" href="{{ '/' | relative_url }}">CronosCode<span class="orange">.</span></a><p>© {{ site.time | date: '%Y' }} Daniel Branysh</p><div><a href="https://github.com/CronosCode">GitHub ↗</a><a href="https://www.linkedin.com/in/daniel-branysh-software-engineer/">LinkedIn ↗</a><a href="mailto:danielbranysh@gmail.com">Email ↗</a></div></footer>
+</body>
+</html>
