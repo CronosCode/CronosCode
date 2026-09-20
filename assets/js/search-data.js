@@ -3,8 +3,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-cronoscode-daniel-branysh",
+    title: "CronosCode — Daniel Branysh",
     section: "Navigation",
     handler: () => {
       window.location.href = "/CronosCode/";
@@ -51,11 +51,11 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/CronosCode/blog/";
               },
-            },{id: "post-multi-head-self-attention-and-why-you-need-the-math-by-daniel-branysh-jul-2025-medium",
+            },{id: "post-attention-required-cloudflare",
         
-          title: 'Multi-Head Self-Attention and Why You Need The Math | by Daniel Branysh |... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Attention Required! | Cloudflare <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "The transformer architecture has dramatically changed the landscape of natural language processing, enabling powerful language models such as GPT and BERT to excel at diverse text-based tasks. At the…",
+        description: "",
         section: "Posts",
         handler: () => {
           
@@ -98,7 +98,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/https://www.linkedin.com/in/daniel-branysh-software-engineer/", "_blank");
+          window.open("https://www.linkedin.com/in/daniel-branysh-software-engineer", "_blank");
         },
       },{
       id: 'light-theme',
