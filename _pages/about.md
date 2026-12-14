@@ -6,7 +6,7 @@ description: Daniel Branysh runs large AI models on one desk-sized box in Austin
 ---
 
 <nav class="chapters shell" aria-label="On this page">
-  <a href="#top">start</a><a href="#numbers">numbers</a><a href="#research">research</a><a href="#recipes">recipes</a><a href="#lately">lately</a><a href="#work">day job</a><a href="#about">about</a><a href="#begin">say hello</a>
+  <a href="#top">start</a><a href="#numbers">numbers</a><a href="#research">study</a><a href="#recipes">recipes</a><a href="#lately">lately</a><a href="#work">day job</a><a href="#about">about</a><a href="#begin">say hello</a>
 </nav>
 
 <section class="hero shell" id="top" aria-labelledby="hero-title">
@@ -35,30 +35,21 @@ description: Daniel Branysh runs large AI models on one desk-sized box in Austin
 </section>
 
 <section class="section shell" id="research" aria-labelledby="research-title">
-  <p class="eyebrow"><span class="num">02</span>Research &amp; study</p>
+  <p class="eyebrow"><span class="num">02</span>Study &amp; writing</p>
   <h2 id="research-title">Where the <em>why</em> comes from.</h2>
-  <p class="lede">Before the home lab, there was research and a lot of math. These are the threads I keep pulling on.</p>
+  <p class="lede">Before the home lab, there was a lot of math. These are the threads I keep pulling on.</p>
   <div class="research-grid">
     <article class="paper">
-      <div class="meta"><span>IEEE · UT Permian Basin</span><span>Undergraduate research</span></div>
-      <h3>Lightweight intrusion detection for ad-hoc vehicle networks</h3>
-      <p>Machine learning that spots attacks, including Sybil attacks, on networks of moving vehicles and edge devices, while staying cheap enough to run on the device itself. Recognized by faculty at UTPB for the research.</p>
-      <ul class="tags"><li>NSL-KDD</li><li>anomaly detection</li><li>edge ML</li><li>security</li></ul>
-      <!-- TODO(Daniel): add the paper's DOI or IEEE Xplore link here as <a class="read" href="...">Read the paper ↗</a> -->
+      <div class="meta"><span>Writing · Medium</span><span>Jul 2024</span></div>
+      <h3>Multi-head self-attention, and why you need the math</h3>
+      <p>A walk through the linear algebra behind attention, the piece every modern language model is built on.</p>
+      <a class="read" href="https://medium.com/@danielbranysh/multi-head-self-attention-and-why-you-need-the-math-a622b036e80f">Read on Medium ↗</a>
     </article>
-    <div class="stack">
-      <article class="paper">
-        <div class="meta"><span>Writing · Medium</span><span>Jul 2024</span></div>
-        <h3>Multi-head self-attention, and why you need the math</h3>
-        <p>A walk through the linear algebra behind attention, the piece every modern language model is built on.</p>
-        <a class="read" href="https://medium.com/@danielbranysh/multi-head-self-attention-and-why-you-need-the-math-a622b036e80f">Read on Medium ↗</a>
-      </article>
-      <article class="paper">
-        <div class="meta"><span>CU Boulder · MS Data Science</span><span>Graduating May 2027</span></div>
-        <h3>Graduate study</h3>
-        <p>Bayesian statistics, computer vision, and large language models, with a data mining project on sensor data for safer hiking and camping calls.</p>
-      </article>
-    </div>
+    <article class="paper">
+      <div class="meta"><span>CU Boulder · MS Data Science</span><span>Graduating May 2027</span></div>
+      <h3>Graduate study</h3>
+      <p>Bayesian statistics, computer vision, and large language models, with a data mining project on sensor data for safer hiking and camping calls.</p>
+    </article>
   </div>
 </section>
 
@@ -128,7 +119,7 @@ description: Daniel Branysh runs large AI models on one desk-sized box in Austin
     <li><time datetime="2026-12-03">Dec 3, 2026</time><div><b>Agent dashboard is up on the GX10</b><span>One page where every local agent reports in. The groundwork for more always-on helpers.</span></div></li>
     <li><time datetime="2026-12-01">Dec 1, 2026</time><div><b>humann.ai links to the family chat</b><span>One easy address to share instead of explaining ports and IPs.</span></div></li>
     <li><time datetime="2026-11-30">Nov 30, 2026</time><div><b>humann.ai is live</b><span>Static site on Cloudflare Workers with a newsletter signup.</span></div></li>
-    <li><time datetime="2026-11">Nov 2026</time><div><b>The GX10 arrives</b><span>A desk-sized Grace Blackwell machine with 128 GB of unified memory. The home lab begins.</span></div></li>
+    <li><time datetime="2026-11-07">Nov 7, 2026</time><div><b>The GX10 arrives</b><span>A desk-sized Grace Blackwell machine with 128 GB of unified memory. The home lab begins.</span></div></li>
     <li><time datetime="2025-08">Aug 2025</time><div><b>Started the MS in Data Science at CU Boulder</b><span>Bayesian methods, vision, and language models, finishing May 2027.</span></div></li>
   </ul>
 </section>
