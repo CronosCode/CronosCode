@@ -7,7 +7,8 @@ Daniel Branysh’s personal site, built with Jekyll. The homepage is a custom, r
 - `_pages/about.md`: homepage content and links.
 - `_layouts/studio.liquid`: document metadata, navigation, and footer.
 - `assets/css/studio.css`: colors, typography, responsive layouts, and CSS illustrations.
-- `assets/img/cronoscode.svg`: site icon.
+- `assets/img/cronoscode.svg`: old site icon (studio layout).
+- `assets/img/cronoscode-logo.svg`: site logo and tab icon. `og-card.png` is the 1200x630 share image.
 
 The homepage uses system fonts and local assets, with no JavaScript or external font dependencies. It includes keyboard focus styles, a skip link, and reduced-motion support. Existing secondary pages retain the al-folio layouts.
 
