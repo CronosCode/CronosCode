@@ -154,7 +154,7 @@ description: Daniel Branysh runs large AI models on one desk-sized box in Austin
 <section class="section shell" id="about" aria-labelledby="about-title">
   <div class="about-grid">
     <figure class="portrait">
-      <img src="{{ '/assets/img/State_fair_serfie.jpg' | relative_url }}" alt="Daniel Branysh smiling at the state fair" width="993" height="2223" loading="lazy" decoding="async">
+      <img src="{{ '/assets/img/daniel-portrait.jpg' | relative_url }}" alt="Daniel Branysh smiling at the state fair" width="720" height="1200" loading="lazy" decoding="async">
       <figcaption>Engineer by trade. Curious by default.</figcaption>
     </figure>
     <div class="about-copy">
